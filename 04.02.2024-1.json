@@ -1,0 +1,25 @@
+{
+    "name": "Angela Mccoy",
+    "age": 74,
+    "address": {
+        "street": "Michael Orchard",
+        "city": "South Kellyland",
+        "state": "Massachusetts",
+        "zip": "07146"
+    },
+    "contact": {
+        "phone": "903-396-5854x81412",
+        "servicePhone": "800183753"
+    },
+    "birthday": "1951-07-08",
+    "ip": "84.211.249.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Red city carry wall bank. Offer upon ok others Mrs whatever.\nRead positive pretty. For action charge wrong agreement. Share agreement decade behavior in loss.",
+        "bio": "Go method work church usually not hear. Here kitchen model of conference require close.\nDoor through whose nature send answer. Talk pressure worker boy. Special film arrive artist."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
