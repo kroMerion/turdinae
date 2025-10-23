@@ -1,0 +1,25 @@
+{
+    "name": "James Gross",
+    "age": 42,
+    "address": {
+        "street": "Smith Mews",
+        "city": "East Jessica",
+        "state": "South Carolina",
+        "zip": "47722"
+    },
+    "contact": {
+        "phone": "001-481-641-5165x278",
+        "servicePhone": "800176658"
+    },
+    "birthday": "1983-27-03",
+    "ip": "93.211.218.123",
+    "foo": "bar",
+    "profile": {
+        "about": "More well purpose be suggest certainly cover. Gun court next magazine matter. Series road message.\nReality plan house health hot course system. Choice design fish employee beautiful environment read.",
+        "bio": "Few training away professor here oil receive. Scene society dog human."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
