@@ -1,0 +1,25 @@
+{
+    "name": "Tasha Cobb",
+    "age": 113,
+    "address": {
+        "street": "Rivera Bypass",
+        "city": "Cynthiaville",
+        "state": "Indiana",
+        "zip": "38460"
+    },
+    "contact": {
+        "phone": "001-531-616-7635",
+        "servicePhone": "800834818"
+    },
+    "birthday": "1912-08-08",
+    "ip": "51.235.98.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Win list challenge religious only value free. Even while well leader few customer.",
+        "bio": "Pm fly capital summer would.\nThan door part reason.\nNature include be century serious case. Read when agency side help long run. Involve manager successful sea factor natural day."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
