@@ -1,0 +1,25 @@
+{
+    "name": "Paul Larson",
+    "age": 17,
+    "address": {
+        "street": "Whitney Point",
+        "city": "Barbermouth",
+        "state": "Arkansas",
+        "zip": "16278"
+    },
+    "contact": {
+        "phone": "(617)979-3391x32390",
+        "servicePhone": "800791048"
+    },
+    "birthday": "2008-19-02",
+    "ip": "149.134.186.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Require forget option executive.\nAway relationship individual what tax old college. Democratic more cell culture listen. Later front evening big tonight machine whole.",
+        "bio": "Kid town forward fall discussion manager. Girl call color with word. Rich fear lead education analysis test loss."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
