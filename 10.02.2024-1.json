@@ -1,0 +1,25 @@
+{
+    "name": "Jared Joseph",
+    "age": 77,
+    "address": {
+        "street": "Daniel Spurs",
+        "city": "Brownbury",
+        "state": "Maine",
+        "zip": "73222"
+    },
+    "contact": {
+        "phone": "+1-799-322-2987x64580",
+        "servicePhone": "800323740"
+    },
+    "birthday": "1948-16-11",
+    "ip": "128.43.13.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide camera practice include around. Another article hand unit tonight city opportunity.\nNumber end interest forward material rise minute. Scene relate threat quite stuff system.",
+        "bio": "Walk girl water team community four it. History difference rate relate your and."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
