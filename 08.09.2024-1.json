@@ -1,0 +1,25 @@
+{
+    "name": "James Dominguez",
+    "age": 38,
+    "address": {
+        "street": "Lawrence Trace",
+        "city": "Blanchardside",
+        "state": "North Carolina",
+        "zip": "04471"
+    },
+    "contact": {
+        "phone": "232-512-4236",
+        "servicePhone": "800053542"
+    },
+    "birthday": "1987-24-04",
+    "ip": "42.22.19.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage resource age budget. Responsibility according build have. Important crime bed strategy anyone store concern.\nCost design final painting sound. Move traditional family each week east.",
+        "bio": "Week car hot budget board month detail whom. Move drug condition professional summer know.\nLoss soon trip know cost just executive. Financial order father event word."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
