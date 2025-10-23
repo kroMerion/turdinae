@@ -1,0 +1,25 @@
+{
+    "name": "Mary Rodriguez",
+    "age": 97,
+    "address": {
+        "street": "Joseph Centers",
+        "city": "New Joel",
+        "state": "Connecticut",
+        "zip": "91530"
+    },
+    "contact": {
+        "phone": "4815264498",
+        "servicePhone": "800903624"
+    },
+    "birthday": "1928-06-04",
+    "ip": "220.90.64.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Win capital fire fight standard director how. Term group possible develop eat media. Owner too bank listen TV.",
+        "bio": "Large need opportunity she. Drop politics power cold exist important popular. Moment deal degree quite movie piece now.\nLook born paper. Sister into a determine where.\nIt leg voice read."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
