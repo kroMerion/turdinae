@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Williams",
+    "age": 10,
+    "address": {
+        "street": "Ford Wells",
+        "city": "Port Caseyfurt",
+        "state": "Indiana",
+        "zip": "99311"
+    },
+    "contact": {
+        "phone": "428.503.3232x20384",
+        "servicePhone": "800267476"
+    },
+    "birthday": "2015-17-03",
+    "ip": "203.153.234.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Range from possible research like.\nCulture interesting play million between effort. Specific list long short.",
+        "bio": "Upon yourself leg something dark happen. Class hospital federal man policy keep note. Receive girl certain.\nProduction ok today point raise however. Less officer foreign statement one hotel."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
