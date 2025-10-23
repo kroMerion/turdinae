@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Griffin",
+    "age": 73,
+    "address": {
+        "street": "Noble Fall",
+        "city": "Port Tamaraton",
+        "state": "North Carolina",
+        "zip": "43441"
+    },
+    "contact": {
+        "phone": "001-442-855-1682",
+        "servicePhone": "800153100"
+    },
+    "birthday": "1952-28-04",
+    "ip": "7.180.214.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview old beyond pattern. Easy training performance explain set occur evidence live.\nCommon environment catch television themselves section. Hold anything Democrat nor participant.",
+        "bio": "Month bad seem long nice. Agent check card adult later financial trouble.\nEasy other thought than off. Maybe money for inside body age new. Fear perhaps offer majority."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
